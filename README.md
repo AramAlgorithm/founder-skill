@@ -17,6 +17,66 @@ through 100 buyer scenarios.
 So you know how to launch, how to market and how to actually make money, before
 you spend thousands of dollars finding out the hard way.
 
+## Verfahrenscheck edition: Founder Operating System
+
+This fork is maintained by [AramAlgorithm](https://github.com/AramAlgorithm) for **Verfahrenscheck**, a sovereign domain intelligence engineering initiative. It preserves the upstream eleven-skill founder pack and adds a Verfahrenscheck-specific decision orchestrator.
+
+**New master skill:** [`verfahrenscheck-founder/SKILL.md`](verfahrenscheck-founder/SKILL.md)
+
+The master skill is intended to support evidence-led founder decisions across two commercial tracks:
+
+| Track | Buyers | Example value proposition |
+| --- | --- | --- |
+| AI consumers | German in-house employment counsel, HR, labor relations and employer associations | Evidence-grounded, reviewable employment-law workflows and assessments |
+| AI producers | Frontier model laboratories, legal AI vendors and evaluation engineering teams | Domain benchmarks, failure discovery, evaluation harnesses and monitored quality |
+
+It brings the upstream board, competitor, buyer, pricing, offer, CFO, marketing, brand, operations, launch and plan methods into a repeatable decision cycle:
+
+```text
+Define economic task and buyer
+  -> gather source-dated evidence
+  -> compare producer and consumer opportunities
+  -> simulate objections (not purchase forecasts)
+  -> interview real buyers and test paid offers
+  -> model costs, revenue, cash timing and runway
+  -> validate prototype, pilot and production gates
+  -> BUILD / SELL / TEST / REVISE / HOLD / STOP
+  -> capture evidence and repeat
+```
+
+### Verfahrenscheck operating principles
+
+- **Evidence before confidence:** Label material claims `OBSERVED`, `ASSUMPTION`, `SIMULATED` or `UNKNOWN`; record sources, dates and disconfirming evidence.
+- **Simulated buyers are not customers:** Start with 20 synthetic scenarios. A 100-buyer run is useful for discovering objections, but not as evidence of conversion, demand or signed revenue.
+- **Cash-conscious execution:** Compare a revenue-generating service or pilot against building a platform. Model founder effort, expert legal review, model inference, infrastructure, customer acquisition and cash collection delays.
+- **Human agency and review:** For German legal workflows, distinguish LLM-assisted design-time knowledge engineering from approved deterministic runtime execution. Track legal sources, Case/Standard/Assessment Graphs, replay and human interpretation boundaries.
+- **Evaluation integrity:** Track actual model/version, traces, latency, costs, error taxonomy, independent holdouts and separate human legal review. Deterministic tests alone do not establish judicial correctness.
+- **Approval boundaries:** Do not spend money, deploy, contact customers, disclose confidential information or commit expert-review costs without authorization.
+
+### Use the Verfahrenscheck skill
+
+The new master skill currently lives in the repository root, **outside** the upstream Claude plugin's `skills/` directory. Install it separately rather than assuming the upstream plugin discovers it automatically:
+
+```bash
+git clone https://github.com/AramAlgorithm/founder-skill.git
+mkdir -p ~/.claude/skills
+cp -r founder-skill/verfahrenscheck-founder ~/.claude/skills/
+```
+
+For project-local use, copy the same folder into `.claude/skills/` instead. To use it as an instruction-only mode, provide [its SKILL.md](verfahrenscheck-founder/SKILL.md) to your assistant. ChatGPT skill installation may require packaging this folder separately; the presence of the folder in GitHub does not mean it is automatically installed in ChatGPT.
+
+**Example requests:**
+
+- "Compare a paid German employment-law workflow pilot with a frontier-model evaluation contract."
+- "Run a cash-constrained founder review and rank the lowest-cost revenue experiments."
+- "Simulate 20 employer-side enterprise buying committee objections, then design a real buyer validation test."
+- "Set pilot acceptance criteria for an evidence-grounded AI assessment workflow."
+- "Evaluate TCO, revenue timing and the build-versus-sell decision for an AI evaluation service."
+
+### Scope and maturity
+
+The **existing eleven upstream skills and their four Python utilities remain unchanged**. The Verfahrenscheck master skill is an initial orchestration layer, not yet a completed rewrite of all eleven skills. End-to-end execution of the master skill, enterprise buyer-panel adapters, independent legal validation and packaged cross-platform installation still require testing. Do not represent forecast calculations or synthetic panel results as verified customer outcomes.
+
 ## Install
 
 Paste this repo link into Claude and say `install skill`:
