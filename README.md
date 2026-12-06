@@ -253,4 +253,4 @@ Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai). Siblings:
 
 ## License
 
-MIT. Take it, change it, ship it.
+The upstream Founder Skill remains MIT-licensed; see [LICENSE](LICENSE). Original Verfahrenscheck-specific contributions are subject to the [internal-use notice](LICENSE-INTERNAL.md) to the extent permitted by existing rights and licenses. Previously granted rights are unaffected. This public fork is not a confidential workspace; use a separate private repository for internal development.
